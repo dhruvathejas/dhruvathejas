@@ -1,10 +1,9 @@
 - 👋 Hi, I’m @dhruvathejas
 - 👀 I’m interested in coding and AI
-- 🌱 I’m currently learning IoT and AI using block-based coding. I'm also learning HTML and CSS for web development.
-I'm learning python too!
+- 🌱 I’m currently learning IoT and AI using block-based coding. I'm also learning HTML and CSS for web development. I'm learning python too!
 - 💞️ I’m looking to collaborate on something interesting.
 - I'll take up any project ya know!
-- 📫 How to reach me ... I am still a kid. Probably, you may want to reach out to my parents.
+- 📫 How to reach me ... I am still a kid. I am 9 yrs old. Probably, you may want to reach out to my parents.
 - 😄 Pronouns: He, his, him
 - ⚡ Fun fact: Did you know that banana is a berry? Now, what I don't understand is... If a banana is a berry, why is it not called a banberry?
 
